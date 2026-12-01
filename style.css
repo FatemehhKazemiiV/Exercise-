@@ -1,0 +1,285 @@
+/* General Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(120deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* Main Website */
+
+.website {
+    width: 100%;
+    max-width: 1000px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Header */
+
+.header {
+    background: linear-gradient(100deg, #263f75, #465d9b);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 4px solid #eeeeee;
+}
+
+.header h1 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Main Content */
+
+.main-content {
+    background-color: white;
+    padding: 20px;
+}
+
+/* Navigation Menu */
+
+.menu-area {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 30px;
+    padding: 14px 16px;
+    background: #f3f5fc;
+    border: 1px solid #e4e8f5;
+    border-radius: 12px;
+}
+
+.menu-title {
+    color: #304878;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    padding-left: 14px;
+    border-left: 2px solid #cbd4f0;
+}
+
+.menu-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.menu-links a {
+    display: inline-block;
+    padding: 8px 14px;
+    color: #405581;
+    background-color: #ffffff;
+    border: 1px solid #e0e5f2;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.menu-links a:hover {
+    color: #ffffff;
+    background-color: #506bc5;
+    border-color: #506bc5;
+    transform: translateY(-2px);
+}
+
+/* Sections */
+
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f6f5fc;
+    border: 1px solid #e8e6f4;
+    border-right: 5px solid #6878c7;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    scroll-margin-top: 20px;
+}
+
+.section h2 {
+    color: #304878;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.section p {
+    color: #555555;
+    font-size: 13px;
+    line-height: 2.2;
+}
+
+/* Students Table */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    text-align: center;
+}
+
+th {
+    background-color: #304878;
+    color: white;
+    padding: 12px;
+    font-size: 13px;
+}
+
+td {
+    padding: 12px;
+    font-size: 13px;
+    color: #444444;
+    border-bottom: 1px solid #eeeeee;
+}
+
+tbody tr:hover {
+    background-color: #f0f1fc;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Lessons */
+
+.lesson-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.lesson-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #eeeeee;
+    transition: 0.3s;
+}
+
+.lesson-item:hover {
+    border-color: #6878c7;
+    transform: translateX(-3px);
+}
+
+.lesson-number {
+    background-color: #e8eaff;
+    color: #465d9b;
+    padding: 8px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+.lesson-item h3 {
+    color: #304878;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.lesson-item p {
+    font-size: 12px;
+}
+
+/* Footer */
+
+.footer {
+    background: #263f75;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+}
+
+.footer p {
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.footer strong {
+    color: #aebeff;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .header h1 {
+        font-size: 18px;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .section {
+        padding: 12px;
+    }
+
+    .section h2 {
+        font-size: 15px;
+    }
+
+    th,
+    td {
+        padding: 8px 4px;
+        font-size: 10px;
+    }
+
+    .menu-area {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menu-title {
+        padding-left: 0;
+        border-left: none;
+    }
+
+    .menu-links {
+        width: 100%;
+        gap: 6px;
+    }
+
+    .menu-links a {
+        padding: 7px 10px;
+        font-size: 11px;
+    }
+
+    .lesson-item {
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .lesson-number {
+        font-size: 10px;
+        padding: 7px;
+    }
+}
